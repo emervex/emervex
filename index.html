@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080711">
+  <title>EMERVEX — Beyond The Game</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Russo+One&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js-enabled");</script>
+</head>
+
+<body>
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-logo">EV</div>
+    <div class="loader-name">EMERVEX</div>
+    <div class="loader-track"><i></i></div>
+    <div class="loader-caption">ENTERING THE COMMUNITY</div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <canvas id="universe"></canvas>
+  <div class="noise"></div>
+  <div class="cursor-aura" id="cursorAura"></div>
+
+  <!-- Floating EV hologram -->
+  <div class="energy-device" id="energyOrb">
+    <div class="holo-aura"></div>
+    <div class="holo-ring ring-one"></div>
+    <div class="holo-ring ring-two"></div>
+    <div class="holo-ring ring-three"></div>
+    <div class="holo-core">
+      <div class="holo-scan"></div>
+      <span>EV</span>
+      <small>EMERVEX</small>
+    </div>
+    <div class="holo-particle particle-one"></div>
+    <div class="holo-particle particle-two"></div>
+    <div class="holo-particle particle-three"></div>
+  </div>
+
+  <!-- New compact widget -->
+  <aside class="signal-widget">
+    <div class="signal-heading">
+      <span class="signal-indicator"></span>
+      EV SIGNAL
+      <span class="signal-live">LIVE</span>
+    </div>
+
+    <div class="signal-main">
+      <div>
+        <div class="signal-time" id="hudClock">00:00</div>
+        <div class="signal-label">LOCAL TIME</div>
+      </div>
+
+      <div class="sound-wave" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+    </div>
+
+    <div class="signal-divider"></div>
+
+    <div class="signal-footer">
+      <span>COMMUNITY SYSTEM</span>
+      <b>ACTIVE</b>
+    </div>
+  </aside>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-topline">
+        <a href="#home" class="brand">
+          <span class="brand-symbol">EV</span>
+          <span>EMER<span>VEX</span></span>
+        </a>
+        <div class="hero-top-status"><i></i> GAMING COMMUNITY</div>
+      </div>
+
+      <div class="hero-background-word">EMERVEX</div>
+      <div class="hero-grid"></div>
+
+      <div class="hero-main">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            WELCOME TO OUR WORLD
+            <span class="eyebrow-line"></span>
+          </div>
+
+          <h1>BEYOND<br>THE <span class="hero-gradient">GAME.</span></h1>
+
+          <p class="hero-description">
+            EmerVex — игровое сообщество, в котором игры становятся
+            общими историями, а участники — одной командой.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#moments" class="button button-primary">
+              <span>СМОТРЕТЬ МОМЕНТЫ</span><b>↘</b>
+            </a>
+            <a href="#community" class="button button-ghost">
+              НАШ МИР <span>↗</span>
+            </a>
+          </div>
+
+          <div class="hero-footnote">
+            <span>01</span><span class="footnote-line"></span>
+            <span>ONE COMMUNITY. ONE TEAM.</span>
+          </div>
+        </div>
+
+        <div class="hero-art reveal">
+          <div class="hero-art-glow"></div>
+          <div class="orbit orbit-outer"></div>
+          <div class="orbit orbit-middle"></div>
+          <div class="orbit orbit-inner"></div>
+          <div class="orbit orbit-tilted"></div>
+
+          <div class="hero-core">
+            <div class="core-light"></div>
+            <div class="core-letter">EV</div>
+            <div class="core-name">EMERVEX</div>
+          </div>
+
+          <div class="floating-chip chip-one"><i class="purple-dot"></i> COMMUNITY</div>
+          <div class="floating-chip chip-two"><i class="green-dot"></i> UNITED TEAM</div>
+          <div class="floating-chip chip-three"><i class="pink-dot"></i> NEXT LEVEL</div>
+          <div class="art-cross cross-one">✳</div>
+          <div class="art-cross cross-two">✦</div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="hero-bottom-left"><span class="bottom-dot"></span> A COMMUNITY BUILT TOGETHER</div>
+        <a href="#community" class="scroll-down">SCROLL TO EXPLORE <span>↓</span></a>
+        <div class="hero-bottom-right">EMV / 001</div>
+      </div>
+    </section>
+
+    <!-- COMMUNITY -->
+    <section class="section community-section" id="community">
+      <div class="section-kicker reveal"><span>01</span><i></i> WHO WE ARE</div>
+
+      <div class="intro-layout">
+        <div class="intro-heading reveal">
+          <p class="mini-overline">NOT JUST A GAME</p>
+          <h2>МЫ — <span class="gradient-text">БОЛЬШЕ,</span><br>ЧЕМ КЛАН.</h2>
+          <div class="heading-mark"></div>
+        </div>
+
+        <div class="intro-text reveal">
+          <p class="intro-lead">
+            <strong>EmerVex</strong> — игровое сообщество, объединённое
+            интересом к играм, общению и командному взаимодействию.
+          </p>
+          <p>
+            Мы собираемся вместе, создаём игровые моменты, поддерживаем
+            участников и развиваем собственную атмосферу. У нас есть
+            общая цель — расти, становиться сильнее и выходить на новый уровень.
+          </p>
+          <div class="intro-signature"><span></span> BUILT BY THE COMMUNITY</div>
+        </div>
+      </div>
+
+      <div class="values-grid">
+        <article class="value-card reveal">
+          <div class="value-top"><span class="value-icon">✦</span><span>01 / PEOPLE</span></div>
+          <h3>ЛЮДИ</h3>
+          <p>Главная часть сообщества — те, кто создаёт его атмосферу.</p>
+          <div class="value-bottom">EMERVEX COMMUNITY</div>
+        </article>
+
+        <article class="value-card reveal">
+          <div class="value-top"><span class="value-icon">⌁</span><span>02 / GAMEPLAY</span></div>
+          <h3>ИГРЫ</h3>
+          <p>Совместные катки, стримы и моменты, которые остаются с нами.</p>
+          <div class="value-bottom">PLAY TOGETHER</div>
+        </article>
+
+        <article class="value-card reveal">
+          <div class="value-top"><span class="value-icon">◈</span><span>03 / FUTURE</span></div>
+          <h3>БУДУЩЕЕ</h3>
+          <p>Новые идеи, новые участники и движение к большой цели.</p>
+          <div class="value-bottom">NEXT LEVEL</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- MOMENTS -->
+    <section class="section moments-section" id="moments">
+      <div class="section-kicker reveal"><span>02</span><i></i> THE ARCHIVE</div>
+
+      <div class="section-title-row reveal">
+        <div>
+          <p class="mini-overline">RECORDED IN EMERVEX</p>
+          <h2>НАШИ <span class="gradient-text">МОМЕНТЫ.</span></h2>
+        </div>
+        <p class="section-side-description">
+          Не просто видео. Это игровые истории, которые мы создаём вместе.
+        </p>
+      </div>
+
+      <div class="moments-grid">
+        <article class="moment-card moment-large reveal">
+          <div class="moment-media">
+            <video src="pubg-moment.mp4" autoplay muted loop playsinline preload="auto" disablepictureinpicture></video>
+            <div class="moment-overlay"></div>
+            <span class="moment-count">01 / 04</span>
+            <span class="moment-live">PUBG</span>
+          </div>
+          <div class="moment-details">
+            <div><span>COMMUNITY GAMEPLAY</span><h3>BATTLEGROUNDS</h3></div>
+            <div class="moment-arrow">↗</div>
+          </div>
+        </article>
+
+        <article class="moment-card reveal">
+          <div class="moment-media">
+            <video src="auto-moment.mp4" autoplay muted loop playsinline preload="auto" disablepictureinpicture></video>
+            <div class="moment-overlay"></div>
+            <span class="moment-count">02 / 04</span>
+            <span class="moment-live">DRIVING</span>
+          </div>
+          <div class="moment-details">
+            <div><span>GAMEPLAY</span><h3>AUTO MOMENT</h3></div>
+            <div class="moment-arrow">↗</div>
+          </div>
+        </article>
+
+        <article class="moment-card reveal">
+          <div class="moment-media">
+            <video src="clip-1.mp4" autoplay muted loop playsinline preload="auto" disablepictureinpicture></video>
+            <div class="moment-overlay"></div>
+            <span class="moment-count">03 / 04</span>
+            <span class="moment-live">CLIP</span>
+          </div>
+          <div class="moment-details">
+            <div><span>COMMUNITY MOMENT</span><h3>CLIP ONE</h3></div>
+            <div class="moment-arrow">↗</div>
+          </div>
+        </article>
+
+        <article class="moment-card reveal">
+          <div class="moment-media">
+            <video src="clip-2.mp4" autoplay muted loop playsinline preload="auto" disablepictureinpicture></video>
+            <div class="moment-overlay"></div>
+            <span class="moment-count">04 / 04</span>
+            <span class="moment-live">CLIP</span>
+          </div>
+          <div class="moment-details">
+            <div><span>COMMUNITY MOMENT</span><h3>CLIP TWO</h3></div>
+            <div class="moment-arrow">↗</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="special-clip reveal">
+        <div class="special-clip-copy">
+          <div class="special-label"><i class="green-dot"></i> MODERATOR SPECIAL / 05</div>
+          <p class="mini-overline">TUB_RED MOMENT</p>
+          <h3>КОГДА<br><span class="green-gradient">КОМАНДА</span><br>НЕ БРОСАЕТ.</h3>
+          <p class="special-description">Отдельный игровой момент нашего модератора Tub_red.</p>
+          <a href="https://www.twitch.tv/tub_red" target="_blank" rel="noopener" class="button button-green">
+            КАНАЛ TUB_RED <span>↗</span>
+          </a>
+        </div>
+
+        <div class="special-clip-frame">
+          <div class="special-frame-glow"></div>
+          <video src="tubred-save.mp4.mp4" autoplay muted loop playsinline preload="auto" disablepictureinpicture></video>
+          <span class="special-frame-label">TUB_RED / COMMUNITY</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="section team-section" id="team">
+      <div class="section-kicker reveal"><span>03</span><i></i> THE PEOPLE</div>
+
+      <div class="section-title-row reveal">
+        <div>
+          <p class="mini-overline">MEET THE CREW</p>
+          <h2>НАША <span class="gradient-text">КОМАНДА.</span></h2>
+        </div>
+        <p class="section-side-description">Разные роли, характеры и интересы. Одна общая команда.</p>
+      </div>
+
+      <div class="team-grid">
+        <article class="person-card person-founder reveal">
+          <div class="person-top"><span>01 / FOUNDER</span><span class="person-role">♛ ОСНОВАТЕЛЬ</span></div>
+          <div class="person-avatar"><div class="avatar-orbit"></div><span>EV</span></div>
+          <div class="person-name founder-name">EmerVex</div>
+          <div class="person-position">Основатель сообщества</div>
+          <p>Создаёт и развивает EmerVex. Главная цель — вывести сообщество на международный уровень, объединяя игроков и развивая команду.</p>
+          <div class="person-tags"><span>FOUNDER</span><span>COMMUNITY</span><span>DEVELOPMENT</span></div>
+          <div class="person-footer"><span>THE CREATOR</span><span>01</span></div>
+        </article>
+
+        <article class="person-card person-assistant reveal">
+          <div class="person-top"><span>02 / ASSISTANT</span><span class="person-role">✧ АССИСТЕНТ</span></div>
+          <div class="person-avatar"><div class="avatar-orbit"></div><span>F</span></div>
+          <div class="person-name assistant-name">FlameVibe</div>
+          <div class="person-position">Ассистент администратора</div>
+          <p>Добрый и дружелюбный участник команды. Любит канал EmerVex, много играет в PUBG и является одним из создателей клана.</p>
+          <div class="person-tags"><span>PUBG</span><span>ASSISTANT</span><span>CO-CREATOR</span></div>
+          <div class="person-footer"><span>THE ASSISTANT</span><span>02</span></div>
+        </article>
+
+        <article class="person-card person-moderator reveal">
+          <div class="person-top"><span>03 / MODERATOR</span><span class="person-role">⬡ МОДЕРАТОР</span></div>
+          <div class="person-avatar"><div class="avatar-orbit"></div><span>T</span></div>
+          <div class="person-name moderator-name">Tub_red</div>
+          <div class="person-position">Модератор / Стример</div>
+          <p>Добрый и дружелюбный участник команды. Играет в PUBG, CS и Amazing, любит проводить время в играх вместе с компанией.</p>
+          <div class="person-tags"><span>PUBG</span><span>CS</span><span>AMAZING</span><span>STREAMER</span></div>
+          <div class="person-footer"><span>THE MODERATOR</span><span>03</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STRUCTURE -->
+    <section class="section structure-section" id="structure">
+      <div class="section-kicker reveal"><span>04</span><i></i> TEAM STRUCTURE</div>
+
+      <div class="section-title-row reveal">
+        <div>
+          <p class="mini-overline">ROLES & RESPONSIBILITIES</p>
+          <h2>ЕДИНАЯ <span class="gradient-text">СИСТЕМА.</span></h2>
+        </div>
+        <p class="section-side-description">У каждого своя задача, а результат создаём вместе.</p>
+      </div>
+
+      <div class="structure-list">
+        <div class="structure-row structure-founder reveal">
+          <span class="structure-index">01</span><span class="structure-symbol">♛</span>
+          <div class="structure-info"><h3>Администрация</h3><p>Развитие, организация и управление сообществом.</p></div>
+          <span class="structure-member">EMERVEX</span><span class="structure-arrow">↗</span>
+        </div>
+
+        <div class="structure-row structure-assistant reveal">
+          <span class="structure-index">02</span><span class="structure-symbol">✧</span>
+          <div class="structure-info"><h3>Ассистенты</h3><p>Помощь администрации и поддержка участников.</p></div>
+          <span class="structure-member">FLAMEVIBE</span><span class="structure-arrow">↗</span>
+        </div>
+
+        <div class="structure-row structure-moderator reveal">
+          <span class="structure-index">03</span><span class="structure-symbol">⬡</span>
+          <div class="structure-info"><h3>Модерация</h3><p>Порядок, помощь и комфортная атмосфера.</p></div>
+          <span class="structure-member">TUB_RED</span><span class="structure-arrow">↗</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FUTURE -->
+    <section class="future-section">
+      <div class="future-orb future-orb-one"></div>
+      <div class="future-orb future-orb-two"></div>
+      <div class="future-lines"></div>
+
+      <div class="future-content reveal">
+        <p class="mini-overline">THE NEXT CHAPTER</p>
+        <h2>НАША ЦЕЛЬ —<br><span>ВЫЙТИ ЗА ГРАНИЦЫ.</span></h2>
+        <p>Мы хотим вывести EmerVex на международный уровень, расширять сообщество, создавать новые возможности и объединять игроков.</p>
+        <div class="future-stamp">EMERVEX / NEXT LEVEL / 2026</div>
+      </div>
+    </section>
+
+    <!-- SOCIALS -->
+    <section class="section socials-section" id="channels">
+      <div class="section-kicker reveal"><span>05</span><i></i> OFFICIAL CHANNELS</div>
+
+      <div class="section-title-row reveal">
+        <div>
+          <p class="mini-overline">FOLLOW THE JOURNEY</p>
+          <h2>EMERVEX <span class="gradient-text">ONLINE.</span></h2>
+        </div>
+        <p class="section-side-description">Мои страницы и площадки сообщества.</p>
+      </div>
+
+      <div class="social-grid">
+        <a class="social-card social-youtube reveal" href="https://www.youtube.com/@EmerVex" target="_blank" rel="noopener">
+          <span class="social-icon">▶</span>
+          <span class="social-content"><b>YouTube</b><small>Канал EmerVex</small></span>
+          <span class="social-arrow">↗</span><span class="social-glint"></span>
+        </a>
+
+        <a class="social-card social-twitch reveal" href="https://www.twitch.tv/emervex" target="_blank" rel="noopener">
+          <span class="social-icon">◉</span>
+          <span class="social-content"><b>Twitch</b><small>Стримы EmerVex</small></span>
+          <span class="social-arrow">↗</span><span class="social-glint"></span>
+        </a>
+
+        <a class="social-card social-discord reveal" href="https://discord.gg/vex12715" target="_blank" rel="noopener">
+          <span class="social-icon">◈</span>
+          <span class="social-content"><b>Discord</b><small>Наше общение</small></span>
+          <span class="social-arrow">↗</span><span class="social-glint"></span>
+        </a>
+
+        <a class="social-card social-donate reveal" href="https://www.donationalerts.com/r/emervex" target="_blank" rel="noopener">
+          <span class="social-icon">✧</span>
+          <span class="social-content"><b>DonationAlerts</b><small>Поддержка канала</small></span>
+          <span class="social-arrow">↗</span><span class="social-glint"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- MODERATOR LINKS -->
+    <section class="section moderator-social-section">
+      <div class="section-kicker reveal"><span>06</span><i></i> MODERATOR CHANNELS</div>
+
+      <div class="section-title-row reveal">
+        <div>
+          <p class="mini-overline">CREATOR SPOTLIGHT</p>
+          <h2>TUB_RED <span class="green-gradient">ONLINE.</span></h2>
+        </div>
+        <p class="section-side-description">Отдельные каналы нашего модератора.</p>
+      </div>
+
+      <div class="moderator-social-grid">
+        <a class="social-card social-twitch reveal" href="https://www.twitch.tv/tub_red" target="_blank" rel="noopener">
+          <span class="social-icon">◉</span>
+          <span class="social-content"><b>Twitch / Tub_red</b><small>Стримы модератора</small></span>
+          <span class="social-arrow">↗</span><span class="social-glint"></span>
+        </a>
+
+        <a class="social-card social-youtube reveal" href="https://www.youtube.com/channel/UCqkt9L9JHgusz33bdkmIZ7A" target="_blank" rel="noopener">
+          <span class="social-icon">▶</span>
+          <span class="social-content"><b>YouTube / Tub_red</b><small>Видео и записи</small></span>
+          <span class="social-arrow">↗</span><span class="social-glint"></span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="brand">
+      <span class="brand-symbol">EV</span>
+      <span>EMER<span>VEX</span></span>
+    </a>
+    <div class="footer-center">ONE COMMUNITY. ONE TEAM.</div>
+    <a href="#home" class="footer-up">BACK TO TOP ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
